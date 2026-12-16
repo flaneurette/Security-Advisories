@@ -265,7 +265,7 @@ chown -R www-data:www-data /var/www
 
 --
 
-Reporter: activelore
+Reporter: flaneurette
 Tested on: Ubuntu 24.04 LTS Noble, kernel 6.8.0-101-generic
 
 P.S. Things to consider:
@@ -322,5 +322,5 @@ weak on servers specifically.
 
 Hope this helps.
 
-/activelore
+/flaneurette
 ```
